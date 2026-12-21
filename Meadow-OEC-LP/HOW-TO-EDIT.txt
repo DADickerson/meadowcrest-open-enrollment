@@ -1,0 +1,47 @@
+MEADOWCREST - MEDICARE ADVANTAGE OPEN ENROLLMENT LANDING PAGE - HOW TO EDIT
+=============================================================================
+
+One page: index.html. Open it in any code editor, change the text, save, refresh.
+
+FILES
+  index.html        the whole landing page (sections are labelled with <!-- comments -->)
+  css/layout.css    original colors, buttons, blue/gold lines and rounded card shapes
+  css/site.css      page layout + phone/tablet fixes (main colors listed at the top)
+  js/site.js        enrollment countdown, phone menu, appointment form checks, footer year
+  images/web/       light .webp copies of the big photos (the originals in images/ were 5-10 MB each)
+  After editing a css/js file, bump the "?v=" number where it is linked in index.html.
+
+SECTIONS (top to bottom)  ->  menu link
+  Hero ......................... Home (#top)
+  Enrollment countdown
+  Meadowcrest makes it easy .... The Process (#process)
+  Benefits ..................... Benefits (#benefits)
+  Video from Dr. Dickert
+  Patient quotes (slideshow)
+  Call our team ................ Contact a Rep (#contact)
+  Begin the process form ....... Make An Appointment (#appointment)
+  The menu is in two places: <nav class="header-nav"> (desktop) and #mobile-menu (phones).
+
+ENROLLMENT COUNTDOWN
+  Works out the date by itself every year. Oct 15 - Dec 7 it shows "XX Days Left to
+  Enroll" (and "Last Day to Enroll!" on Dec 7). The rest of the year it shows the days
+  until enrollment opens on Oct 15. To change the dates edit OPEN / CLOSE in js/site.js.
+
+PLACEHOLDERS - search index.html for "Lorem ipsum"
+  - Benefits: the third figure. It used to say "$250 Copay for Primary Care Physician Visits",
+    which contradicted the "$0 Copay for Primary Care Physician Visits" next to it.
+    Also double-check every amount against the current Humana plan.
+  - Second patient quote in the slideshow.
+  - Footer email: the old link went to name@example.com but showed
+    xxxxx@meadowcrestfp.com - put the address you want in both the href and the text.
+  - Appointment form: a plain HTML page cannot send email. In index.html set action=""
+    on <form class="appt-form"> to your form service (Formspree, Netlify Forms, the
+    website's mailer...) and remove data-demo. Until then "Schedule" checks the fields and
+    shows a thank-you note with the phone number.
+
+VIDEO
+  Plays from https://www.meadowcrestfp.com/wp-content/uploads/2022/10/Dr.-Alex.mp4 -
+  if that file moves, update the <source src="..."> in the Video section.
+
+BACKUP
+  The page as it was before this cleanup: _backup_before_cleanup/

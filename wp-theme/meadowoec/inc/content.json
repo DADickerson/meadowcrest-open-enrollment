@@ -1,0 +1,339 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "#top",
+            "image": {
+                "$img": "images/meadow-logo.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "#top"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "The Process",
+                            "url": "#process"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Benefits",
+                            "url": "#benefits"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact a Rep",
+                            "url": "#contact"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Make An Appointment",
+                            "url": "#appointment"
+                        }
+                    }
+                }
+            ],
+            "link_url_2": "tel:+13527950644",
+            "text": "352-795-0644"
+        },
+        "footer": {
+            "link_url": "#top",
+            "image": {
+                "$img": "images/meadow-logo-footer.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "text": "Call our team",
+            "link": {
+                "$link": {
+                    "title": "352-795-0644",
+                    "url": "tel:+13527950644"
+                }
+            },
+            "link_2": {
+                "$link": {
+                    "title": "xxxxx@meadowcrestfp.com",
+                    "url": "mailto:xxxxx@meadowcrestfp.com"
+                }
+            },
+            "text_2": "<p>Meadowcrest Family Physicians accepts Medicare Advantage plans from Humana and Ultimate Health Care</p>",
+            "text_3": "© Copyright",
+            "text_4": "2022",
+            "text_5": "|&nbsp; Meadowcrest Family Physicians &nbsp;|&nbsp; All Rights Reserved &nbsp;|&nbsp; Site Design",
+            "link_3": {
+                "$link": {
+                    "title": "D-Zignz",
+                    "url": "https://dzignz.me"
+                }
+            },
+            "image_2": {
+                "$img": "images/meadow-logo-footer.png",
+                "alt": "Meadowcrest Family Physicians"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "#top"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "The Process",
+                            "url": "#process"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Benefits",
+                            "url": "#benefits"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact a Rep",
+                            "url": "#contact"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Make An Appointment",
+                            "url": "#appointment"
+                        }
+                    }
+                }
+            ],
+            "link_4": {
+                "$link": {
+                    "title": "Schedule Your Appointment",
+                    "url": "#appointment"
+                }
+            },
+            "link_url_2": "tel:+13527950644",
+            "text_6": "352-795-0644",
+            "text_7": "Mon–Fri, 8 a.m. – 5 p.m."
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Medicare Advantage Open Enrollment ends December 7. Meadowcrest Family Physicians' insurance rep will walk you through your Humana Medicare Advantage options. Call 352-795-0644.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/web/oec-hero.webp",
+                        "alt": ""
+                    },
+                    "heading": "THE BENEFIT OF SWITCHING<br />TO MEDICARE ADVANTAGE?",
+                    "heading_2": "<strong>great benefits.</strong>",
+                    "items": [
+                        {
+                            "item": "Lower Monthly Premiums"
+                        },
+                        {
+                            "item": "Keep Your Primary Care Physician"
+                        },
+                        {
+                            "item": "Receive Outstanding Care"
+                        },
+                        {
+                            "item": "Large Network of Specialists"
+                        },
+                        {
+                            "item": "$0 Copay for PCP"
+                        }
+                    ],
+                    "text": "<i>Our insurance rep will explain your options<br /> and make the switch easy.</i>",
+                    "link": {
+                        "$link": {
+                            "title": "Patient Enrollment Form",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "don_t_wait_medicare_advantage_op",
+                    "items": [
+                        {
+                            "css_class": "uk-text-center uk-text-left@m uk-visible@m",
+                            "heading": "Don’t wait. Medicare advantage Open Enrollment&nbsp;ends <span style=\"color: #35b9f1\">December 7</span>"
+                        },
+                        {
+                            "css_class": "uk-text-center uk-text-left@m uk-hidden@m",
+                            "heading": "Don’t wait. Medicare advantage Open Enrollment&nbsp;ends<br /> <span style=\"color: #35b9f1\">December 7</span>"
+                        }
+                    ],
+                    "text": "Days",
+                    "text_2": "Left to Enroll"
+                },
+                {
+                    "acf_fc_layout": "meadowcrest_makes_it_easy_steps",
+                    "heading": "Meadowcrest",
+                    "text": "Makes it easy",
+                    "text_2": "Finding a plan that’s right for you shouldn’t take a lot of time. We accept Humana Medicare Advantage. To help you determine which one makes the most sense, our insurance representative will walk you through your options.",
+                    "heading_2": "<em>Follow These Simple Steps</em>",
+                    "cards": [
+                        {
+                            "heading": "<span class=\"step-num\">1</span><span class=\"step-name\">Schedule</span>",
+                            "text": "<p>Schedule a time to speak with our representative</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\">2</span><span class=\"step-name\">Review</span>",
+                            "text": "<p>Review your options and have your questions answered</p>"
+                        },
+                        {
+                            "heading": "<span class=\"step-num\">3</span><span class=\"step-name\">Enroll</span>",
+                            "text": "<p>Enroll in your Medicare Advantage plan before <strong>December 7</strong></p>"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "benefits",
+                    "heading": "Hundreds of Our Patients Have Switched to Medicare Advantage",
+                    "text": "Why You Should Too:",
+                    "items": [
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Tier 1 and 2 Prescription Drugs</p>"
+                        },
+                        {
+                            "text": "$0",
+                            "text_2": "<p>Copay for Primary Care Physician Visits</p>"
+                        }
+                    ],
+                    "text_2": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "items_2": [
+                        {
+                            "image": {
+                                "$img": "images/teeth.png",
+                                "alt": ""
+                            },
+                            "text": "<p>Dental Benefits Include Dentures and Necessary Extractions</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/eye.png",
+                                "alt": ""
+                            },
+                            "text": "<p>Vision Benefits Include Annual Exam and $400 Credit for Eyewear or Contact Lenses</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/ear.png",
+                                "alt": ""
+                            },
+                            "text": "<p>Routine Hearing Benefits Include Fitting, Evaluations and Exams for $0 Copays</p>"
+                        }
+                    ],
+                    "text_3": "<p>Find out how a Humana Medicare Advantage Plan can save you money.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "video",
+                    "heading": "A Message from Dr. Dickert",
+                    "text": "<em>How Different Plans Can Save You Money</em>",
+                    "video_url": "https://www.meadowcrestfp.com/wp-content/uploads/2022/10/Dr.-Alex.mp4",
+                    "text_2": "Your browser does not play this video.",
+                    "link": {
+                        "$link": {
+                            "title": "Download it here",
+                            "url": "https://www.meadowcrestfp.com/wp-content/uploads/2022/10/Dr.-Alex.mp4"
+                        }
+                    },
+                    "link_2": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "testimonials",
+                    "text": "<em>Hundreds of patients have switched.<br>Here’s what they’re saying:</em>",
+                    "items": [
+                        {
+                            "text": "“I’ve saved so much on prescriptions since making the switch”",
+                            "text_2": "– Patient"
+                        },
+                        {
+                            "text": "“Lorem ipsum dolor sit amet.”",
+                            "text_2": "– Patient"
+                        }
+                    ],
+                    "link_url": "#",
+                    "link_url_2": "#",
+                    "link": {
+                        "$link": {
+                            "title": "Schedule Your Appointment Today!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "call_our_team",
+                    "heading": "Call our team",
+                    "link": {
+                        "$link": {
+                            "title": "352-795-0644",
+                            "url": "tel:+13527950644"
+                        }
+                    },
+                    "text": "<p>Our Meadowcrest insurance rep is available Monday through Friday 8 a.m. to 5 p.m. via phone or in person, to walk you through your options and answer any questions. Call us today.</p>",
+                    "link_2": {
+                        "$link": {
+                            "title": "Schedule Your Appointment!",
+                            "url": "#appointment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "appointment_form",
+                    "heading": "Begin the Process",
+                    "text": "Talk With a Medicare Rep Today",
+                    "text_2": "*Required for submission"
+                }
+            ]
+        }
+    }
+}

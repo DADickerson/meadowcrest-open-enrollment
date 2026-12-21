@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Meadowcrest OEC landing page - site.css
+   Loaded after layout.css (which keeps the original colors, buttons, lines
+   and rounded card shapes). This file lays the page out cleanly on every
+   screen size. Main colors:
+     light blue #35b9f1   navy #004f6d / #0d506e   gold #D5B680   text #707070
+   ========================================================================== */
+
+:root { --navy: #004f6d; --navy2: #0d506e; --header-h: 92px; }
+/* (no CSS smooth scrolling: UIkit animates the menu scrolling itself) */
+body { overflow-x: hidden; background: #fff; }
+img { max-width: 100%; height: auto; }
+[id] { scroll-margin-top: var(--header-h); }
+.uk-container-alt { padding-left: 5%; padding-right: 5%; }
+@media (max-width: 639px) { .uk-container-alt { padding-left: 20px; padding-right: 20px; } }
+
+/* Buttons: keep the original pill look, make long labels wrap neatly */
+.btn-v3.uk-button { line-height: 1.3 !important; padding: 12px 30px !important; min-height: 46px; white-space: normal; max-width: 100%; transition: background-color .2s, color .2s; }
+.btn-v3.uk-button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* --------------------------------------------------------------------------
+   Header
+   -------------------------------------------------------------------------- */
+.header { background: #fff; z-index: 980; box-shadow: 0 2px 14px rgba(0,79,109,.08); }
+.header-bar { display: flex; align-items: center; gap: 20px; min-height: var(--header-h); }
+.header-logo { flex: none; line-height: 0; }
+.header .logo { max-width: 220px; margin: 0; }
+.header-nav { margin-left: auto; align-self: stretch; }
+.header .nav { display: flex; height: 100%; margin: 0; padding: 0; list-style: none; }
+.header .nav li { display: flex; }
+.header .nav a { display: flex; align-items: center; padding: 0 26px; font-size: .95rem; font-weight: 600; color: var(--navigation); border-top: 6px solid transparent; transition: background-color .2s, color .2s, border-color .2s; }
+.header .nav a:hover, .header .nav li.uk-active a { color: var(--blue2); background: var(--muted); border-top-color: var(--blue2); text-decoration: none; }
+@media (max-width: 1399px) { .header .nav a { padding: 0 18px; font-size: .9rem; } }
+
+.header-tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.header-call { display: inline-flex; align-items: center; gap: 8px; color: var(--navy) !important; font-weight: 700; padding: 8px 12px; border-radius: 10px; }
+.header-call:hover { background: var(--muted); text-decoration: none; }
+.menu-toggle { background: none; border: 2px solid var(--blue); color: var(--blue); border-radius: 10px; width: 46px; height: 46px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.menu-toggle:hover { background: var(--blue); color: #fff; }
+@media (max-width: 639px) { :root { --header-h: 72px; } .header .logo { max-width: 160px; } }
+
+/* Phone menu */
+.mobile-menu .uk-offcanvas-bar { background: var(--navy); padding: 30px 28px; }
+.mobile-menu .mm-logo { margin: 6px 0 26px; }
+.mobile-menu .uk-nav-default > li > a { color: #fff; font-size: 1.15rem; font-weight: 600; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+.mobile-menu .uk-nav-default > li > a:hover { color: var(--blue); }
+.mobile-menu .mm-cta { margin-top: 26px; width: 100%; }
+.mobile-menu .mm-call { margin-top: 22px; color: rgba(255,255,255,.8); }
+.mobile-menu .mm-call a { color: #fff; font-weight: 700; font-size: 1.15rem; }
+
+/* --------------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------------- */
+.hero { position: relative; background: url('../images/web/oec-hero.webp') center bottom / cover no-repeat; padding: 90px 0 150px; min-height: 560px; display: flex; align-items: center; }
+.hero::before { content: ""; position: absolute; inset: 0 0 8% 0; background: linear-gradient(90deg, rgba(0,40,60,.55) 0%, rgba(0,40,60,.25) 45%, rgba(0,40,60,0) 70%); pointer-events: none; }
+.hero > .uk-container-alt { position: relative; width: 100%; box-sizing: border-box; }
+.hero-copy { max-width: 640px; color: #fff; }
+.hero-title { color: #fff; font-size: 3rem; line-height: 1.15; margin: 0; text-shadow: 0 2px 14px rgba(0,0,0,.25); }
+.hero-kicker { font-size: 2.4rem; font-weight: 800; text-transform: uppercase; margin: 18px 0 6px; line-height: 1.1; text-shadow: 0 2px 14px rgba(0,0,0,.25); }
+.hero .line { margin: 10px 0 18px; width: 260px; max-width: 60%; }
+.hero-list { font-size: 1.3rem; line-height: 1.6; margin: 0 0 22px; }
+.hero-list li { text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.hero-note { color: #fff; margin: 0 0 22px; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+@media (max-width: 1199px) { .hero-title { font-size: 2.5rem; } .hero-kicker { font-size: 2rem; } }
+@media (max-width: 959px) {
+	.hero { background-position: 70% bottom; padding: 70px 0 120px; min-height: 0; }
+	.hero::before { background: linear-gradient(180deg, rgba(0,40,60,.6) 0%, rgba(0,40,60,.35) 70%, rgba(0,40,60,0) 100%); }
+}
+@media (max-width: 639px) {
+	.hero { padding: 48px 0 100px; background-position: 72% bottom; }
+	.hero-title { font-size: 1.85rem; }
+	.hero-kicker { font-size: 1.6rem; }
+	.hero-list { font-size: 1.1rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Enrollment countdown
+   -------------------------------------------------------------------------- */
+.deadline { padding: 36px 0; background: #fff; }
+.deadline-row { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+.deadline-text { color: #014f6e; font-size: 1.5rem; line-height: 1.3; margin: 0; flex: 1 1 420px; }
+.deadline-text span { color: var(--blue); }
+.deadline-box { background: #046; border-radius: 15px; padding: 16px 36px; display: inline-flex; align-items: center; gap: 16px; flex: none; }
+.deadline-num { font-size: 3rem; color: #fff; font-weight: 800; line-height: 1; }
+.deadline-label { font-size: 1.2rem; color: var(--blue); text-transform: uppercase; font-weight: 800; line-height: 1.1; max-width: 140px; }
+@media (max-width: 767px) {
+	.deadline-row { flex-direction: column; text-align: center; gap: 18px; }
+	.deadline-text { flex: none; font-size: 1.25rem; }
+	.deadline-box { padding: 14px 26px; }
+	.deadline-num { font-size: 2.4rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Process / steps
+   -------------------------------------------------------------------------- */
+.process { padding-top: 60px; padding-bottom: 90px; }
+.section-title { color: #35BAF2; font-size: 3.4rem; margin: 0; line-height: 1; }
+.section-sub { color: #72849c; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 10px 0 6px; }
+.process-intro { max-width: 640px; margin: 26px auto 30px; font-size: 1.05rem; }
+.process-steps-title { color: #35BAF2; text-transform: none; margin: 0 0 40px; }
+.steps-grid { margin-top: 0; }
+.step-card { margin: 15px 0 0 15px; padding: 46px 40px 90px; }
+.step-card p { color: #fff; margin: 0; font-size: 1.05rem; }
+.step-head { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; }
+.step-num { color: var(--blue); font-size: 3.5rem; line-height: 1; font-weight: 800; }
+.step-name { color: #fff; font-size: 1.6rem; font-weight: 800; }
+@media (max-width: 959px) { .steps-grid > * { max-width: 460px; margin-left: auto; margin-right: auto; } .step-card { padding: 40px 34px 70px; } }
+@media (max-width: 639px) { .section-title { font-size: 2.4rem; } .process { padding-bottom: 60px; } }
+
+/* --------------------------------------------------------------------------
+   Benefits
+   -------------------------------------------------------------------------- */
+.benefits { position: relative; background: url('../images/web/switch-background.webp') center top / cover no-repeat; padding: 120px 0 170px; }
+.benefits-row { display: flex; justify-content: flex-end; }
+.benefits-block2 { width: 50%; box-sizing: border-box; padding: 40px 40px 70px; color: #fff; }
+.benefits-title { color: #fff; font-size: 2.1rem; line-height: 1.15; margin: 0; }
+.benefits-sub { color: #fff; font-size: 1.5rem; text-transform: uppercase; margin: 8px 0 0; }
+.benefits .line-2 { margin-bottom: 34px; }
+.benefit p { color: #fff; margin: 0; font-size: .95rem; line-height: 1.4; }
+.benefit .benefit-figure { font-size: 3.4rem; font-weight: 800; line-height: 1.1; margin-bottom: 8px; }
+.benefit-icon { height: 56px; width: auto; margin-bottom: 12px; object-fit: contain; }
+.benefit-grid { row-gap: 26px; }
+.benefits-cta { margin-top: 34px; }
+.benefits-cta p { color: #fff; }
+.wave { position: absolute; left: 0; bottom: -1px; width: 100%; height: 110px; display: block; }
+@media (max-width: 1199px) { .benefits-block2 { width: 62%; } }
+@media (max-width: 959px) {
+	.benefits { padding: 340px 0 140px; background-position: 20% top; background-size: auto 520px; background-color: var(--navy); }
+	.benefits-row { justify-content: center; }
+	.benefits-block2 { width: 100%; max-width: 640px; background-color: rgba(0,79,109,.88); }
+	.wave { height: 70px; }
+}
+@media (max-width: 639px) {
+	.benefits { padding-top: 230px; background-size: auto 360px; }
+	.benefits-block2 { padding: 30px 18px 60px; border-radius: 25px 25px 150px 25px; }
+	.benefits-title { font-size: 1.5rem; }
+	.benefits-sub { font-size: 1.15rem; }
+	.benefit .benefit-figure { font-size: 2.5rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Video
+   -------------------------------------------------------------------------- */
+.video-block { background: url('../images/web/palm-tree.webp') left top / 55% no-repeat var(--navy); padding: 70px 0 110px; }
+.video-title { color: #fff; font-size: 1.9rem; margin: 0; }
+.video-sub { color: #fff; font-weight: 300; text-transform: uppercase; font-size: 1.1rem; margin: 8px 0 24px; }
+.video-block .line-3 { margin: 0 auto 34px; width: 80px; }
+.video-frame { max-width: 760px; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 18px 40px rgba(0,0,0,.3); background: #000; aspect-ratio: 16 / 9; }
+.video-frame video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+@media (max-width: 639px) { .video-block { padding: 50px 0 80px; background-size: 90%; } .video-title { font-size: 1.4rem; } }
+
+/* --------------------------------------------------------------------------
+   Testimonials
+   -------------------------------------------------------------------------- */
+.patients { position: relative; background: url('../images/web/patient-background.webp') center top / cover no-repeat var(--navy); padding: 150px 0 110px; margin-top: -60px; }
+.patients-box { max-width: 520px; background: rgba(0,40,60,.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-radius: 25px 25px 120px 25px; padding: 34px 34px 50px; }
+.patients-intro { color: #fff; text-align: center; margin: 0 0 14px; }
+.quote { padding: 0 44px; text-align: center; }
+.quote-text { color: #fff; font-size: 1.5rem; font-weight: 800; line-height: 1.3; margin: 0 0 14px; }
+.stars { color: var(--gold); display: flex; justify-content: center; gap: 4px; margin-bottom: 10px; }
+.stars svg { fill: var(--gold); }
+.quote-name { color: #fff; text-transform: uppercase; font-size: .95rem; letter-spacing: 1px; margin: 0; }
+.quote-nav { position: absolute; top: 40%; color: #fff; padding: 8px; }
+.quote-nav:hover { color: var(--blue); }
+.quote-prev { left: -8px; }
+.quote-next { right: -8px; }
+.quote-dots { margin-top: 8px; }
+.quote-dots > * > * { border-color: rgba(255,255,255,.8); }
+.quote-dots > .uk-active > * { background: #fff; }
+@media (max-width: 959px) { .patients { padding: 330px 0 80px; background-size: auto 420px; } .patients-box { margin: 0 auto; } }
+@media (max-width: 639px) { .patients { padding-top: 220px; background-size: auto 300px; background-position: 70% top; } .patients-box { padding: 28px 18px 44px; } .quote { padding: 0 30px; } .quote-text { font-size: 1.2rem; } }
+
+/* --------------------------------------------------------------------------
+   Call our team
+   -------------------------------------------------------------------------- */
+.call { position: relative; background: url('../images/web/palm-tree-bottom.webp') right top / auto 110% no-repeat #fff; padding: 90px 0 170px; }
+.call-card { position: relative; background: url('../images/web/call-block.webp') left center / cover no-repeat; border-radius: 25px 25px 150px 25px; min-height: 380px; display: flex; justify-content: flex-end; overflow: hidden; box-shadow: 0 18px 40px rgba(0,40,60,.18); }
+.call-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0) 35%, rgba(0,40,60,.55) 65%); }
+.call-photo { display: none; }
+.call-copy { position: relative; width: 50%; padding: 40px 40px 60px 0; color: #fff; }
+.call-title { color: #fff; font-size: 2.4rem; margin: 0; }
+.call-phone { font-size: 1.8rem; font-weight: 800; margin: 8px 0 4px; }
+.call-phone a { color: #fff; }
+.call-phone a:hover { color: var(--blue); text-decoration: none; }
+.call-copy .line-5 { margin: 6px 0 16px; }
+.call-copy p { color: #fff; }
+@media (max-width: 959px) {
+	.call { padding: 70px 0 130px; background-size: auto 70%; }
+	.call-card { flex-direction: column; background: var(--navy); min-height: 0; }
+	.call-card::before { display: none; }
+	.call-photo { display: block; aspect-ratio: 16 / 9; background: url('../images/web/call-block.webp') 20% center / cover no-repeat; }
+	.call-copy { width: 100%; box-sizing: border-box; padding: 30px 30px 70px; }
+}
+@media (max-width: 639px) { .call-title { font-size: 1.7rem; } .call-phone { font-size: 1.5rem; } .call-copy { padding: 24px 22px 70px; } }
+
+/* --------------------------------------------------------------------------
+   Appointment form
+   -------------------------------------------------------------------------- */
+.appointment { background: var(--navy2); padding: 50px 0 80px; }
+.form-block { padding: 50px 70px 80px; }
+.form-title { color: #fff; margin: 0; font-size: 2.6rem; }
+.form-sub { color: #fff; text-transform: uppercase; font-size: 1.3rem; margin: 6px 0 4px; }
+.appt-form { margin-top: 36px; }
+.appt-label { display: block; color: #fff; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
+.appt-form .input-line2 { color: #fff; height: 46px; font-size: 1.1rem; padding: 5px 4px; border-bottom: 2px solid rgba(255,255,255,.75) !important; transition: border-color .2s; }
+.appt-form .input-line2:hover { border-bottom-color: #fff !important; }
+.appt-form .input-line2:focus { border-bottom-color: var(--blue) !important; outline: none; box-shadow: 0 2px 0 0 var(--blue); }
+.appt-form .input-line2.is-invalid { border-bottom-color: #ff8a80 !important; box-shadow: 0 2px 0 0 #ff8a80; }
+.appt-req { text-align: center; color: #ffd2cc; font-size: .9rem; margin: 6px 0 18px; }
+.appt-status { margin: 20px auto 0; max-width: 520px; text-align: center; padding: 12px 16px; border-radius: 12px; font-weight: 600; }
+.appt-status.is-ok { background: rgba(53,185,241,.18); color: #fff; border: 1px solid var(--blue); }
+.appt-status.is-error { background: rgba(255,138,128,.15); color: #ffd2cc; border: 1px solid #ff8a80; }
+@media (max-width: 639px) { .form-block { padding: 36px 22px 70px; border-radius: 25px 25px 120px 25px; } .form-title { font-size: 1.8rem; } .form-sub { font-size: 1rem; } }
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.footer { background: var(--navy2); padding: 30px 0 34px; }
+.footer-row { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+.footer-logo { width: 260px; }
+.footer-contact { background: #3bf; color: #fff; border-radius: 15px; padding: 16px 34px; display: inline-block; }
+.footer-contact-title { font-size: 2.2rem; font-weight: 800; text-transform: uppercase; color: #fff; margin: 0 0 6px; line-height: 1.1; }
+.footer-contact-links { margin: 0; font-size: 1.15rem; font-weight: 700; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.footer-contact-links a { color: #fff; }
+.footer-contact-links a:hover { color: var(--navy); text-decoration: none; }
+.footer-contact-links .sep { color: var(--navy); }
+.site-bottom { background: var(--navy2); border-top: 1px solid rgba(255,255,255,.12); padding: 18px 0 26px; }
+.site-bottom p { color: var(--light); text-align: center; font-size: .85rem; margin: 6px 0; }
+@media (max-width: 767px) {
+	.footer-row { flex-direction: column; text-align: center; }
+	.footer-logo { width: 200px; }
+	.footer-contact { padding: 14px 22px; }
+	.footer-contact-title { font-size: 1.5rem; }
+	.footer-contact-links { justify-content: center; font-size: 1rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Fixes after review
+   -------------------------------------------------------------------------- */
+em { color: inherit; }                         /* UIkit colours <em> pink by default */
+.hero-copy { max-width: 780px; }
+.stars svg polygon, .stars svg path { fill: var(--gold); stroke: var(--gold); }
+@media (max-width: 959px) { .benefits { padding-bottom: 90px; } .video-block { padding-top: 40px; } }
+@media (max-width: 767px) { .footer-contact-links { flex-direction: column; align-items: center; } .footer-contact-links .sep { display: none; } }
+
+/* Benefits: start the glass box below the gold wave at the top of the photo
+   (the wave is about 9.5% of the photo's width tall) */
+@media (min-width: 960px) { .benefits { padding-top: calc(9.5vw + 50px); } }
+
+/* Countdown box: centered in its column, and its text centered inside it on every screen
+   (the inner grid's gutter used to push the text off-center) */
+.countdown-col { display: flex; justify-content: center; }
+.countdown-box { text-align: center; }
+.countdown-box > .uk-grid { flex-direction: column; margin-left: 0 !important; }
+.countdown-box > .uk-grid > * { padding-left: 0 !important; margin-top: 0 !important; }
+.countdown-box > .uk-grid > * + * { margin-top: 4px !important; }
+
+/* Footer design credit */
+.site-bottom a.site-credit { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.site-bottom a.site-credit:hover { color: var(--blue); }
